@@ -22,3 +22,5 @@ Sans chemin: dossier courant s'il contient `libft.h`, sinon le dossier parent du
 - Une fonction absente (ou un `libft.h` incomplet) n'empeche pas de compiler les autres tests.
 - `--strict`: chaque malloc mis en echec a tour de role (NULL attendu, sans fuite), taille exacte des allocations, fuzzing contre la libc avec des buffers de taille exacte, entrees de 1 Mo et listes de 100000 noeuds.
 - Les tests en erreur sont ecrits dans `errors/<nom_fonction>.txt` (entree, attendu, obtenu).
+# Bugs connus
+Si vous modifiez le contenu à la création d'un noeud, les tests de malloc échouent
